@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+mlruns/
+mlflow.db
+*.md
+eval/
+pipeline/
+tests/
+dags/
+artifacts/
+model_candidate.pkl
+model_dummy.pkl

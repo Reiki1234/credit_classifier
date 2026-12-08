@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T18:53:19.035018",
+  "timestamp": "2026-12-08T22:21:00.275483",
   "model_path": "/Users/konstantinmerkuskin/Desktop/Питон/model.pkl",
   "scaler_path": "/Users/konstantinmerkuskin/Desktop/Питон/scaler.pkl",
   "eval_path": "/Users/konstantinmerkuskin/Desktop/Питон/eval/eval_set.csv",

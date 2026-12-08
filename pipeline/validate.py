@@ -1,7 +1,3 @@
-"""
-Quality gate: проверяет, что accuracy >= порога.
-Запуск: python pipeline/validate.py artifacts/eval_results_model.json
-"""
 import os
 import sys
 import json
@@ -40,10 +36,7 @@ if __name__ == "__main__":
     main()
 PYEOf
 cat > pipeline/validate.py << 'PYEOF'
-"""
-Quality gate: проверяет, что accuracy >= порога.
-Запуск: python pipeline/validate.py artifacts/eval_results_model.json
-"""
+
 import os
 import sys
 import json
