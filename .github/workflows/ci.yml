@@ -23,9 +23,9 @@ jobs:
 
       - name: Run tests
         run: |
-          pytest tests/ -v
+          PYTHONPATH=. pytest tests/ -v
 
       - name: Quality gate
         run: |
-          python pipeline/evaluate.py model.pkl
-          python pipeline/validate.py artifacts/eval_results_model.json
+          PYTHONPATH=. python pipeline/evaluate.py model.pkl
+          PYTHONPATH=. python pipeline/validate.py artifacts/eval_results_model.json
