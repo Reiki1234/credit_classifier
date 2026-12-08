@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-12-08T19:15:01.230966",
+  "model_path": "/Users/konstantinmerkuskin/Desktop/Питон/model_dummy.pkl",
+  "scaler_path": "/Users/konstantinmerkuskin/Desktop/Питон/scaler.pkl",
+  "eval_path": "/Users/konstantinmerkuskin/Desktop/Питон/eval/eval_set.csv",
+  "n_valid": 20,
+  "accuracy": 0.6,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "confusion_matrix": {
+    "tp": 0,
+    "tn": 12,
+    "fp": 0,
+    "fn": 8
+  },
+  "errors": [
+    {
+      "id": 3,
+      "expected": 1,
+      "predicted": 0,
+      "comment": "Высокий рейтинг опытный самозанятый"
+    },
+    {
+      "id": 6,
+      "expected": 1,
+      "predicted": 0,
+      "comment": "Молодой с высоким рейтингом и работой"
+    },
+    {
+      "id": 7,
+      "expected": 1,
+      "predicted": 0,
+      "comment": "Средний возраст высокий рейтинг"
+    },
+    {
+      "id": 9,
+      "expected": 1,
+      "predicted": 0,
+      "comment": "Типичный одобренный заёмщик"
+    },
+    {
+      "id": 11,
+      "expected": 1,
+      "predicted": 0,
+      "comment": "Пограничный случай"
+    },
+    {
+      "id": 13,
+      "expected": 1,
+      "predicted": 0,
+      "comment": "Максимальные значения"
+    },
+    {
+      "id": 19,
+      "expected": 1,
+      "predicted": 0,
+      "comment": "Очень высокий доход маленькая сумма"
+    },
+    {
+      "id": 22,
+      "expected": 1,
+      "predicted": 0,
+      "comment": "Высокий доход высокий рейтинг"
+    }
+  ]
+}

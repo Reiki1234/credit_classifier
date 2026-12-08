@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-08T18:53:20.105552",
+  "model_path": "/Users/konstantinmerkuskin/Desktop/Питон/model_candidate.pkl",
+  "scaler_path": "/Users/konstantinmerkuskin/Desktop/Питон/scaler.pkl",
+  "eval_path": "/Users/konstantinmerkuskin/Desktop/Питон/eval/eval_set.csv",
+  "n_valid": 20,
+  "accuracy": 0.9,
+  "precision": 0.875,
+  "recall": 0.875,
+  "f1": 0.875,
+  "confusion_matrix": {
+    "tp": 7,
+    "tn": 11,
+    "fp": 1,
+    "fn": 1
+  },
+  "errors": [
+    {
+      "id": 9,
+      "expected": 1,
+      "predicted": 0,
+      "comment": "Типичный одобренный заёмщик"
+    },
+    {
+      "id": 20,
+      "expected": 0,
+      "predicted": 1,
+      "comment": "Средний доход низкий рейтинг"
+    }
+  ]
+}

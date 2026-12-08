@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T18:53:19.035018",
+  "model_path": "/Users/konstantinmerkuskin/Desktop/Питон/model.pkl",
+  "scaler_path": "/Users/konstantinmerkuskin/Desktop/Питон/scaler.pkl",
+  "eval_path": "/Users/konstantinmerkuskin/Desktop/Питон/eval/eval_set.csv",
+  "n_valid": 20,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "confusion_matrix": {
+    "tp": 8,
+    "tn": 12,
+    "fp": 0,
+    "fn": 0
+  },
+  "errors": []
+}
