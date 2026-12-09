@@ -32,3 +32,4 @@ mlartifacts/
 
 # Jupyter
 .ipynb_checkpoints/
+.Rhistory
